@@ -1,0 +1,7 @@
+bin/
+build/
+.vscode/
+environment.md
+src/protocol/grpc/
+images/
+checkpoint/
